@@ -20,5 +20,5 @@ https://the-internet.herokuapp.com/login
 Valid Login Successful
 Invalid Password Test Passed**
 
-<img width="800" height="600" alt="img1" src="https://github.com/user-attachments/assets/8c29930f-349a-41ea-b423-898deb0cb79c" />
+<img width="400" height="300" alt="img1" src="https://github.com/user-attachments/assets/8c29930f-349a-41ea-b423-898deb0cb79c" />
 
